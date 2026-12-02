@@ -1,0 +1,6 @@
+{
+  "name": "Mansano Advogados",
+  "description": "Escritório de advocacia em Marília/SP conduzido pelo Dr. Isaque Mansano e pela Dra. Monica Mansano. Atuação ética, estratégica e próxima.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
